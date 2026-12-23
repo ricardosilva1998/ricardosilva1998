@@ -1,53 +1,57 @@
 <h1 align="center">Hi, I'm Ricardo 👋</h1>
 
 <p align="center">
-  <b>Frontend Developer · Lisbon, Portugal</b><br>
-  I build websites and web apps with JavaScript, TypeScript and Vue.js.
+  <b>Software Developer at Capgemini · Lisbon, Portugal</b><br>
+  I build web apps with TypeScript, Vue and React, from the interface to the database.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ricardosilva98/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:ricardomrbs1998@gmail.com"><img src="https://img.shields.io/badge/Email-C14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://twitter.com/R1C4RD098"><img src="https://img.shields.io/badge/@R1C4RD098-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.instagram.com/r1card0s98/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 ## About me
 
+- 💼 Working professionally in web development since 2021, now at Capgemini
+- 🚀 In my own time I build and ship full-stack products, often with AI tools
+- 🏁 Into sim racing, so some of my side projects are for iRacing
 - 🎓 Bachelor's degree in Computer Science
-- 💻 Focused on frontend development, with experience in web development and web design
-- 🌱 Always learning by building
 
-<!--
 ## Featured projects
 
-- **[Project name](https://github.com/ricardosilva1998/REPO)**: what it does and who it's for. *Vue.js, Firebase*
-- **[Project name](https://github.com/ricardosilva1998/REPO)**: what it does and who it's for. *TypeScript, Astro*
--->
+### [Atleta](https://atletanotifications.com)
+A free toolkit for Twitch streamers: Discord notifications, a chat bot and OBS alert overlays, all set up from a web dashboard.<br>
+`Node.js` `Express` `discord.js` `SQLite` · [Live site](https://atletanotifications.com) · [Code](https://github.com/ricardosilva1998/atleta-notifications-helper)
+
+### [Hazard Atlas](https://hazard-atlas.up.railway.app)
+Real disasters rebuilt in 3D where they happened, using open terrain, building and aerial data.<br>
+`JavaScript` `Three.js` `ArcGIS Maps SDK` · [Live site](https://hazard-atlas.up.railway.app)
+
+### [Drisclub](https://drisclub.com)
+An online shop for handmade personalised gifts, with its own admin dashboard.<br>
+`TypeScript` `Astro` `Drizzle` · [Live site](https://drisclub.com) · [Code](https://github.com/ricardosilva1998/adrianas-store)
 
 ## Tech stack
 
-**Languages**
+**Frontend**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
-![Java](https://img.shields.io/badge/Java-F89820?style=flat-square&logo=openjdk&logoColor=white)
-
-**Frameworks and libraries**
-
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
 
-**Tools**
+**Backend and tools**
 
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
 
 ## GitHub stats
 
