@@ -1,42 +1,57 @@
-<h1 align="center"> Hi there. I'm Ricardo. 👋 </h1>
+<h1 align="center">Hi, I'm Ricardo 👋</h1>
 
-##  Contact Me :speech_balloon:
-[![Twitter Badge](https://img.shields.io/badge/-@R1C4RD098-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/R1C4RD098)](https://twitter.com/R1C4RD098) [![Linkedin Badge](https://img.shields.io/badge/-ricardosilva1998-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/ricardosilva1998/)](https://www.linkedin.com/in/ricardosilva98/) [![Gmail Badge](https://img.shields.io/badge/-ricardomrbs1998@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:ricardomrbs1998@gmail.com)](mailto:ricardomrbs1998@gmail.com) [![Instagram Badge](https://img.shields.io/badge/-@r1card0s98-e4405f?style=flat-square&labelColor=f94877&logo=instagram&logoColor=white&link=https://www.instagram.com/r1card0s98//)](https://www.instagram.com/r1card0s98/)
-
-<p align="center"> 
-  Visitor count<br>
-  <img src="https://profile-counter.glitch.me/ricardosilva1998/count.svg" />
+<p align="center">
+  <b>Frontend Developer · Lisbon, Portugal</b><br>
+  I build websites and web apps with JavaScript, TypeScript and Vue.js.
 </p>
 
-<img align="right" width="200" height="161" src="https://media.giphy.com/media/26AHqZycSplGWWPAI/giphy.gif" width="24px">
+<p align="center">
+  <a href="https://www.linkedin.com/in/ricardosilva98/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:ricardomrbs1998@gmail.com"><img src="https://img.shields.io/badge/Email-C14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://twitter.com/R1C4RD098"><img src="https://img.shields.io/badge/@R1C4RD098-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.instagram.com/r1card0s98/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
-I am an Computer Science Bachelor pursuing Frontend Development. Always willing to learn and implement. Proficient in Javascript, CSS, HTML. Have an experience in the fields of Web Development and Web Design. <br /><br />
+## About me
 
+- 🎓 Bachelor's degree in Computer Science
+- 💻 Focused on frontend development, with experience in web development and web design
+- 🌱 Always learning by building
 
-&nbsp; &nbsp; *[View My CV](https://www.linkedin.com/in/ricardosilva98/)*
-&nbsp; &nbsp; |  &nbsp; &nbsp; *[View My Certificates](https://www.linkedin.com/in/ricardosilva98/)*
-<br />
+<!--
+## Featured projects
 
+- **[Project name](https://github.com/ricardosilva1998/REPO)**: what it does and who it's for. *Vue.js, Firebase*
+- **[Project name](https://github.com/ricardosilva1998/REPO)**: what it does and who it's for. *TypeScript, Astro*
+-->
 
-### Tech & Tools Preference
-<img src = "https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white"> <img src = "https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white"> <img src = "https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"> <img src = "https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vue.js&logoColor=4FC08D"> ![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap) <img src = "https://img.shields.io/badge/firebase-ffca28?style=flat&logo=firebase&logoColor=black" >
-<br />
-<img src="http://img.shields.io/badge/-Git-F1502F?style=flat&logo=git&logoColor=FFFFFF"><img src="http://img.shields.io/badge/-Github-000000?style=flat&logo=github&logoColor=FFFFFF"><img src="http://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual%20studio%20code&logoColor=white"> 
-<br />
-<img src="https://img.shields.io/badge/-Microsoft%20Word-164ead?style=flat&logo=microsoft%20word"> <img src="https://img.shields.io/badge/-Microsoft%20Excel-026f39?style=flat&logo=microsoft%20excel"> <img src="https://img.shields.io/badge/-Microsoft%20PowerPoint-b9361a?style=flat&logo=microsoft%20powerpoint">
-<br />
-### Other Languages & Tools I know
-<img src="http://img.shields.io/badge/-Java-F89820?style=flat&logo=java&logoColor=white">  <img src = "https://img.shields.io/badge/Xampp-F37623?style=flat&logo=xampp&logoColor=white" >
+## Tech stack
 
-## &#x1f4c8; GitHub Stats
-<img src="https://miro.medium.com/max/480/0*tWkX7jycteZn1qbC.gif" width="300px" height="195px" align="right"/>
+**Languages**
 
-![Ricardo Silva's github stats](https://github-readme-stats.vercel.app/api?username=ricardosilva1998&show_icons=true&hide_border=true&theme=react)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![Java](https://img.shields.io/badge/Java-F89820?style=flat-square&logo=openjdk&logoColor=white)
 
-<br>
+**Frameworks and libraries**
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ricardosilva1998&theme=radical)<img src="https://github.com/SatYu26/SatYu26/blob/master/Assets/dinotocat.png" alt="dinotocat" style="float: left; margin-right: 10px;" width="300px" />
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black)
 
-<br>
+**Tools**
 
-⭐️ From [ricardosilva1998](https://github.com/ricardosilva1998)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
+
+## GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ricardosilva1998&show_icons=true&hide_border=true&hide_rank=true&hide=issues,contribs&theme=transparent" alt="Ricardo's GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ricardosilva1998&layout=compact&hide_border=true&theme=transparent" alt="Ricardo's most used languages">
+</p>
